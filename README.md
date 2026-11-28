@@ -32,6 +32,7 @@ firmware can be found in the firmware, and the cad files can be found in the cad
 | Buck Converter | 1 | AliExpress | $5.00 | $5.00 | [Link](https://www.aliexpress.us/item/3256801524933400.html) |
 | ESP32 | 1 | AliExpress | $5.33 | $5.33 | [Link](https://aliexpress.us/item/3256806752173225.html) |
 | Screw Terminal | 1 | AliExpress | $1.00 | $1.00 | [Link](https://www.aliexpress.us/item/3256805457212562.html) |
+| 3D Printed Parts | Various | Owned 3D Printer - Dremel Digilab | $0 | $0 | No link available :) |
 | **Subtotal** | **8** | | | **$54.33** | |
 | Estimated Shipping | 1 | | | $10.67 | |
 | **Grand Total** | | | | **$65.00** | |
