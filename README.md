@@ -20,6 +20,10 @@ as for electronics, i am going to be using:
 - 2S rechargeable Li-ion pack + regulator
 as the parts for everything. the wiring diagram can be found in my journal!
 firmware can be found in the firmware, and the cad files can be found in the cad section as well.
+# wiring
+<img width="2932" height="1280" alt="image" src="https://github.com/user-attachments/assets/90f61fdc-8fa9-4dc8-996b-4ebc9c32f2b6" />
+i am essentially using this exact wiring, but I decided to replace the microcontroller with an ESP32 instead to save money :)
+
 
 # bom
 | Item | Qty | Supplier | Cost/Item | Total Cost | Link |
