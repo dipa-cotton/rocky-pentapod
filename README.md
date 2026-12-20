@@ -1,3 +1,4 @@
+
 # rocky-pentapod
 i'm building rocky from project hail mary but movable because i love moving things! it's a 5 legged "pentapod" with joints controlled by servos, and coded in c++.
 
@@ -23,8 +24,7 @@ as for electronics, i am going to be using:
 as the parts for everything. the wiring diagram can be found in my journal!
 firmware can be found in the firmware, and the cad files can be found in the cad section as well.
 # wiring
-<img width="2932" height="1280" alt="image" src="https://github.com/user-attachments/assets/90f61fdc-8fa9-4dc8-996b-4ebc9c32f2b6" />
-i am essentially using this exact wiring, but I decided to replace the microcontroller with an ESP32 instead to save money :)
+<img width="847" height="604" alt="Screenshot 2026-12-20 at 10 44 00 AM" src="https://github.com/user-attachments/assets/798d4c3d-90e7-44ed-b8fc-696a8d44aa90" />
 
 
 # bom
