@@ -1,6 +1,8 @@
 # rocky-pentapod
 i'm building rocky from project hail mary but movable because i love moving things! it's a 5 legged "pentapod" with joints controlled by servos, and coded in c++.
 
+for the servo mounting, there are 2 joints. for the first, there is a teeny platform in the center of the body where a servo will be attached using velcro for easy prototyping. yes, this was on purpose. and for the second joint, there are mounting holes for a servo arm in the arms of rocky.
+
 # pictures
 <img width="591" height="621" alt="Screenshot 2026-10-18 at 6 00 10 PM" src="https://github.com/user-attachments/assets/13f2d91d-054a-4eaf-9b4b-7c50d11f543e" />
 <img width="1090" height="1016" alt="image" src="https://github.com/user-attachments/assets/686cdab0-d157-4122-adc2-7b3622d7ef0c" />
